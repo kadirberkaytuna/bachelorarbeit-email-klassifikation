@@ -1,4 +1,4 @@
-10.20.2026
+20.10.2026
 
 C:\Projekte\Bachelorarbeit\proto\.venv\Scripts\python.exe C:\Projekte\Bachelorarbeit\proto\04_stichprobe.py
 Geprüfte Tickets: 100, davon im Testset: 11, im Trainingsset: 53
