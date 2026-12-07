@@ -1,0 +1,390 @@
+ID,Menge,Label,Vorhersage,Rohantwort,Modell,Input_Tokens,Output_Tokens,Sekunden
+2970,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,808,17,2.46
+11148,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,765,15,1.59
+23004,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,752,15,0.71
+8842,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,848,17,1.29
+12618,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,754,15,0.66
+5455,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,797,15,0.7
+1748,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,786,15,0.99
+27831,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,730,15,1.02
+16751,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,782,15,1.01
+18972,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,718,15,0.99
+21969,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,702,15,0.75
+12365,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,834,17,0.77
+8537,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,832,17,1.89
+11541,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,721,15,1.11
+19049,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,756,17,0.8
+20301,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,769,17,1.07
+6047,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,802,17,0.76
+6717,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,736,15,0.74
+9949,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,717,17,0.75
+13564,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,823,17,0.74
+14256,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,783,15,0.67
+9285,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,732,15,0.65
+2021,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,833,15,1.01
+1144,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,771,15,0.77
+4313,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,840,15,0.68
+27530,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,749,15,0.67
+2983,Testset,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,788,15,0.63
+24484,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,746,15,0.68
+10451,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,840,15,0.78
+19719,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,885,15,1.05
+28572,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,818,17,0.67
+13914,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,738,17,0.71
+8760,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,758,15,0.83
+17914,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,726,15,0.61
+16760,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,753,15,0.79
+17533,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,722,15,0.73
+22889,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,739,15,0.7
+9669,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,739,17,0.65
+2837,Testset,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,820,17,0.7
+5046,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,832,15,0.74
+15944,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,801,15,0.67
+18054,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,831,15,0.8
+2685,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,809,17,0.81
+3051,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,845,15,0.97
+7342,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,757,15,0.88
+3132,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,834,15,0.73
+20076,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,818,15,0.77
+8970,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,846,15,0.74
+15516,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,728,15,0.73
+8809,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,784,17,0.85
+15016,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,773,15,0.79
+22311,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,701,17,0.9
+19895,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,756,15,1.01
+21073,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,721,15,0.71
+11518,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,819,15,0.67
+13764,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,742,15,0.65
+24546,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,792,17,0.97
+25079,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,776,15,1.01
+24757,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,762,17,0.7
+18524,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,838,15,0.71
+7889,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,705,15,0.68
+19185,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,744,15,1.32
+5028,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,725,17,0.9
+7863,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,829,15,0.81
+9915,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,784,15,1.07
+15279,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,830,17,1.14
+10817,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,744,15,1.0
+25024,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,822,15,0.71
+26004,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,731,17,0.77
+23455,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,714,17,0.95
+26307,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,768,15,0.78
+25351,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,754,15,0.81
+27186,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,832,15,0.6
+18058,Testset,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,752,17,0.79
+12246,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,825,15,0.71
+24846,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,894,15,0.95
+8804,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,793,15,0.81
+5945,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,848,15,0.72
+6342,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,723,15,0.76
+26828,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,714,15,0.72
+28376,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,837,15,0.75
+17695,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,736,15,0.74
+27270,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,768,15,0.69
+10192,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,754,15,0.66
+26125,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,746,17,2.17
+23143,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,800,15,0.87
+15718,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,731,15,0.8
+24647,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,847,17,0.62
+24299,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,807,17,0.82
+3160,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,832,15,0.94
+25413,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,804,15,0.74
+5421,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,792,17,0.97
+28558,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,730,15,0.83
+7024,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,753,15,1.3
+18311,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,744,15,0.71
+25151,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,732,15,0.77
+2610,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,843,17,0.66
+19258,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,837,15,0.71
+8436,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,823,15,0.97
+16991,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,859,15,0.97
+9954,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,753,15,0.71
+7345,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,813,17,0.93
+5764,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,786,15,0.83
+18640,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,764,17,0.81
+8945,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,831,17,0.7
+16891,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,813,15,1.04
+27466,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,814,15,1.23
+6065,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,721,17,0.84
+2181,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,832,15,0.83
+13642,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,710,15,0.78
+26788,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,699,15,0.91
+24327,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,762,15,0.71
+19061,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,708,17,0.83
+18488,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,742,15,1.4
+2466,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,826,15,0.78
+19426,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,748,15,1.07
+27823,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,834,17,0.79
+4749,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,718,15,0.72
+28038,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,747,15,0.76
+5882,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,827,15,0.74
+17895,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,783,15,0.81
+25571,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,793,17,1.13
+4550,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,798,17,0.7
+24748,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,734,17,0.73
+9160,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,834,15,0.69
+28375,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,756,15,1.09
+12962,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,834,15,0.68
+6797,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,753,15,0.71
+586,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,849,15,0.84
+8145,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,846,15,0.78
+19245,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,812,15,0.83
+9616,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,754,15,0.87
+13431,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,819,15,0.77
+4058,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,757,15,0.82
+10270,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,787,17,1.04
+9743,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,834,17,0.87
+26497,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,713,15,0.65
+18217,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,733,17,0.74
+4207,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,836,17,0.61
+13397,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,759,15,0.86
+21403,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,735,15,0.65
+22373,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,783,15,1.02
+12823,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,836,15,0.81
+20582,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,815,15,0.73
+14099,Testset,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,736,15,0.95
+22539,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,711,15,0.67
+20262,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,788,17,0.69
+22644,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,764,15,0.62
+13597,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,748,15,0.85
+8248,Testset,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,813,15,1.52
+13827,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,816,15,0.74
+12256,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,776,15,1.06
+7354,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,789,15,1.12
+2899,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,806,17,0.82
+19593,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,779,15,0.75
+5939,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,728,15,0.95
+21799,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,711,15,0.69
+27870,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,776,17,0.64
+13316,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,762,15,0.78
+25313,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,812,15,0.78
+5304,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,706,15,0.76
+27117,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,753,17,0.64
+3482,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,746,17,1.23
+9519,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,826,15,1.08
+3879,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,826,17,0.77
+1128,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,756,15,0.87
+17586,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,706,15,1.09
+9686,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,794,17,0.7
+19974,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,761,17,0.85
+1541,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,818,15,0.75
+28312,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,804,15,1.11
+20726,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,799,15,0.8
+14919,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,755,17,1.07
+21116,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,717,15,0.92
+26134,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,801,15,0.87
+7553,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,811,15,0.79
+17766,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,732,17,0.73
+24700,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,787,15,0.66
+24143,Testset,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,788,15,0.88
+3846,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,789,15,0.89
+8516,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,759,15,0.89
+20233,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,778,17,0.76
+18029,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,756,17,0.7
+3339,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,815,17,0.96
+6531,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,842,17,0.84
+7164,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,822,15,0.89
+6161,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,818,15,0.73
+13684,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,790,17,0.83
+4829,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,818,15,0.61
+17654,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,785,15,0.89
+14206,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,822,15,0.9
+8709,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,833,15,0.77
+13403,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,769,15,0.78
+15340,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,735,15,0.9
+18934,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,711,15,0.66
+19613,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,755,15,1.08
+8979,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,832,17,1.24
+9244,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,811,17,0.69
+7559,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,829,15,0.69
+15236,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,732,17,0.83
+15179,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,825,15,0.73
+1300,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,732,15,0.69
+22839,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,743,15,0.85
+23548,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,808,15,1.55
+9286,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,820,17,0.67
+17495,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,759,17,0.77
+22267,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,780,15,0.84
+21979,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,852,17,0.9
+6407,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,778,17,0.76
+23700,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,764,15,1.44
+242,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,857,15,0.68
+27738,Testset,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,724,17,0.85
+15297,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,784,17,0.96
+9855,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,761,15,0.7
+25297,Testset,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,810,15,1.22
+1319,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,749,15,1.49
+11537,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,789,15,0.79
+26805,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,723,15,0.84
+25492,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,779,15,0.67
+26424,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,859,15,0.71
+25567,Testset,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,729,15,0.88
+23034,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,808,15,0.71
+27687,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,820,15,0.68
+19618,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,838,15,0.76
+13103,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,823,17,0.65
+14602,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,772,15,0.69
+4461,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,841,15,1.12
+23167,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,747,17,0.92
+7982,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,828,17,0.85
+26587,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,781,15,0.79
+24252,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,782,17,0.95
+26361,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,738,17,0.75
+25667,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,711,17,1.03
+15135,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,815,15,0.82
+2025,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,824,15,0.93
+26384,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,844,15,0.75
+5065,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,830,15,0.76
+27336,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,831,15,1.23
+25395,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,799,15,0.8
+8213,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,843,15,0.71
+16260,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,819,15,0.8
+22408,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,770,15,0.86
+15936,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,761,17,0.69
+25854,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,770,15,0.75
+21928,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,744,17,0.83
+7165,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,840,17,0.76
+14839,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,703,15,0.71
+26015,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,839,17,1.19
+28222,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,740,15,0.67
+21835,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,765,15,0.91
+26796,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,815,15,1.1
+3243,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,843,15,0.83
+25803,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,751,17,1.01
+22152,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,805,15,0.93
+24478,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,752,17,0.86
+5635,Testset,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,796,15,1.35
+2011,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,722,17,0.95
+24241,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,765,15,0.71
+18100,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,752,15,0.72
+8215,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,834,15,0.79
+12123,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,796,17,0.92
+4220,Testset,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,845,15,0.67
+11591,Testset,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,813,17,0.77
+4319,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,828,17,0.7
+5999,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,711,15,0.8
+24197,Testset,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,775,15,0.75
+9016,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,725,15,0.69
+20197,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,814,15,0.69
+10822,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,801,15,0.77
+9650,Testset,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,766,15,0.67
+644,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,830,15,0.91
+28261,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,744,15,0.89
+17372,Testset,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,840,17,1.0
+2546,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,775,17,0.83
+7591,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,828,15,0.73
+5617,Testset,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,925,15,0.7
+8441,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,718,15,0.69
+6305,Testset,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,773,15,0.66
+13610,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,806,15,0.67
+28452,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,793,17,0.79
+6665,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,778,17,0.68
+8054,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,858,15,0.6
+11442,Testset,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,757,15,1.1
+3660,Testset,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,848,15,0.85
+23843,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,750,15,0.82
+22319,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,785,17,1.19
+14048,Testset,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,821,15,0.85
+8252,Testset,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,712,15,0.7
+11723,Testset,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,721,17,0.83
+24465,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,747,17,0.7
+5664,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,838,15,0.68
+24508,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,786,17,0.84
+17556,Testset,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,722,17,0.73
+45,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,823,17,0.86
+2289,Testset,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,859,15,0.77
+23260,Testset,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,812,15,0.77
+18088,Testset,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,742,17,0.59
+27783,Testset,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,783,17,0.79
+23484,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,711,17,0.68
+8647,Testset,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,796,17,0.66
+25575,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,838,15,1.03
+28149,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,745,15,0.98
+13681,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,871,15,0.92
+3024,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,805,15,0.7
+6019,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,814,15,0.67
+26206,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,726,15,0.98
+15147,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,830,15,0.78
+20727,Stichprobe,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,758,17,0.8
+24434,Stichprobe,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,724,15,1.32
+10782,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,762,15,0.87
+4361,Stichprobe,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,824,15,0.78
+25383,Stichprobe,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,723,17,1.03
+13488,Stichprobe,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,832,17,0.76
+22399,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,799,15,0.95
+22554,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,737,15,0.81
+21957,Stichprobe,Rechnung/Zahlung,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,779,17,0.79
+9676,Stichprobe,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,822,15,0.85
+26492,Stichprobe,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,841,17,0.82
+18143,Stichprobe,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,771,17,1.16
+19973,Stichprobe,Reklamation/Rückgabe,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,738,17,0.77
+11324,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,739,15,0.7
+7374,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,836,15,0.79
+26476,Stichprobe,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,711,17,0.72
+28297,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,751,15,0.78
+27626,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,731,15,0.93
+10744,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,851,15,0.66
+11419,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,832,15,1.1
+17190,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,766,15,0.69
+19257,Stichprobe,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,794,17,0.81
+6568,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,798,15,0.89
+27729,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,738,15,0.69
+26313,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,798,15,0.84
+24349,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,730,15,1.29
+27132,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,726,15,0.89
+26285,Stichprobe,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,834,15,0.75
+16429,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,780,15,1.12
+4638,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,798,15,0.68
+9343,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,759,15,0.79
+9063,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,773,15,0.71
+8293,Stichprobe,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,704,15,0.75
+10391,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,732,15,1.01
+11565,Stichprobe,Rechnung/Zahlung,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,824,15,0.78
+26705,Stichprobe,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,845,15,0.76
+5143,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,762,15,0.78
+22582,Stichprobe,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,772,15,0.7
+13041,Stichprobe,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,835,15,0.81
+7698,Stichprobe,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,734,15,0.64
+16703,Stichprobe,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,717,17,0.72
+25721,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,761,15,0.71
+16647,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,806,15,1.66
+24168,Stichprobe,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,804,17,0.63
+22903,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,752,15,0.71
+4386,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,756,15,1.84
+3185,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,829,15,1.22
+493,Stichprobe,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,877,17,1.06
+4904,Stichprobe,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,817,15,1.35
+26189,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,885,15,0.73
+5744,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,808,15,0.7
+6625,Stichprobe,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,746,17,0.77
+22043,Stichprobe,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,804,17,0.7
+7177,Stichprobe,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,796,17,0.79
+8741,Stichprobe,Kundenservice,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,809,15,0.92
+20564,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,706,15,0.69
+944,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,852,15,0.86
+1060,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,822,15,0.9
+14413,Stichprobe,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,784,17,1.11
+23054,Stichprobe,Vertriebsanfrage,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,716,17,0.73
+7078,Stichprobe,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,831,17,0.76
+13176,Stichprobe,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,753,15,0.97
+11323,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,775,15,0.8
+24430,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,832,15,1.3
+22430,Stichprobe,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,824,15,0.84
+28432,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,707,15,0.82
+21438,Stichprobe,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,884,15,0.76
+21363,Stichprobe,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,736,17,0.66
+27110,Stichprobe,Vertriebsanfrage,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,741,15,0.99
+25067,Stichprobe,Reklamation/Rückgabe,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,736,15,0.75
+4795,Stichprobe,Rechnung/Zahlung,Rechnung/Zahlung,"{""kategorie"": ""Rechnung/Zahlung""}",gpt-6-luna,783,17,0.77
+27657,Stichprobe,Reklamation/Rückgabe,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,720,15,0.72
+27406,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,744,15,0.99
+8571,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,831,15,1.05
+17453,Stichprobe,Kundenservice,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,763,15,0.76
+20174,Stichprobe,Technischer Support,Technischer Support,"{""kategorie"": ""Technischer Support""}",gpt-6-luna,766,15,0.68
+16726,Stichprobe,Technischer Support,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,710,17,0.86
+1054,Stichprobe,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,708,17,1.04
+18481,Stichprobe,Kundenservice,Vertriebsanfrage,"{""kategorie"": ""Vertriebsanfrage""}",gpt-6-luna,803,17,0.65
+25167,Stichprobe,Rechnung/Zahlung,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,819,15,0.81
+6989,Stichprobe,Technischer Support,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,712,15,0.83
+14399,Stichprobe,Vertriebsanfrage,Kundenservice,"{""kategorie"": ""Kundenservice""}",gpt-6-luna,735,15,0.78
