@@ -1,0 +1,457 @@
+03.12.2026
+
+C:\Projekte\Bachelorarbeit\proto\.venv\Scripts\python.exe C:\Projekte\Bachelorarbeit\proto\06_llm_few_shot.py
+Kandidaten: 1147 Trainingstickets (53 geprüfte Tickets ausgeschlossen)
+
+===== Beispiele (verworfen = Kandidaten vor dem gewählten Ticket) =====
+Rechnung/Zahlung       ID 13264   Rang   3   verworfen   2
+Reklamation/Rückgabe   ID   749   Rang   9   verworfen   8
+Vertriebsanfrage       ID  6332   Rang  18   verworfen  17
+Kundenservice          ID 16578   Rang   2   verworfen   1
+Technischer Support    ID 11013   Rang   1   verworfen   0
+Verworfene Ziehungen gesamt: 28
+
+Zu klassifizieren: 389 Tickets (300 Testset, 89 Stichprobe), davon noch offen: 389
+1/389  2970: Rechnung/Zahlung
+2/389  11148: Technischer Support
+3/389  23004: Technischer Support
+4/389  8842: Vertriebsanfrage
+5/389  12618: Technischer Support
+6/389  5455: Technischer Support
+7/389  1748: Technischer Support
+8/389  27831: Technischer Support
+9/389  16751: Technischer Support
+10/389  18972: Kundenservice
+11/389  21969: Technischer Support
+12/389  12365: Rechnung/Zahlung
+13/389  8537: Rechnung/Zahlung
+14/389  11541: Technischer Support
+15/389  19049: Rechnung/Zahlung
+16/389  20301: Vertriebsanfrage
+17/389  6047: Vertriebsanfrage
+18/389  6717: Kundenservice
+19/389  9949: Vertriebsanfrage
+20/389  13564: Rechnung/Zahlung
+21/389  14256: Technischer Support
+22/389  9285: Technischer Support
+23/389  2021: Technischer Support
+24/389  1144: Technischer Support
+25/389  4313: Technischer Support
+26/389  27530: Technischer Support
+27/389  2983: Kundenservice
+28/389  24484: Kundenservice
+29/389  10451: Kundenservice
+30/389  19719: Technischer Support
+31/389  28572: Rechnung/Zahlung
+32/389  13914: Rechnung/Zahlung
+33/389  8760: Technischer Support
+34/389  17914: Technischer Support
+35/389  16760: Kundenservice
+36/389  17533: Technischer Support
+37/389  22889: Technischer Support
+38/389  9669: Vertriebsanfrage
+39/389  2837: Vertriebsanfrage
+40/389  5046: Technischer Support
+41/389  15944: Technischer Support
+42/389  18054: Technischer Support
+43/389  2685: Rechnung/Zahlung
+44/389  3051: Technischer Support
+45/389  7342: Technischer Support
+46/389  3132: Technischer Support
+47/389  20076: Technischer Support
+48/389  8970: Kundenservice
+49/389  15516: Technischer Support
+50/389  8809: Vertriebsanfrage
+51/389  15016: Kundenservice
+52/389  22311: Vertriebsanfrage
+53/389  19895: Technischer Support
+54/389  21073: Technischer Support
+55/389  11518: Technischer Support
+56/389  13764: Technischer Support
+57/389  24546: Rechnung/Zahlung
+58/389  25079: Technischer Support
+59/389  24757: Vertriebsanfrage
+60/389  18524: Technischer Support
+61/389  7889: Technischer Support
+62/389  19185: Technischer Support
+63/389  5028: Vertriebsanfrage
+64/389  7863: Technischer Support
+65/389  9915: Technischer Support
+66/389  15279: Vertriebsanfrage
+67/389  10817: Technischer Support
+68/389  25024: Technischer Support
+69/389  26004: Vertriebsanfrage
+70/389  23455: Vertriebsanfrage
+71/389  26307: Technischer Support
+72/389  25351: Technischer Support
+73/389  27186: Technischer Support
+74/389  18058: Vertriebsanfrage
+75/389  12246: Technischer Support
+76/389  24846: Technischer Support
+77/389  8804: Technischer Support
+78/389  5945: Technischer Support
+79/389  6342: Technischer Support
+80/389  26828: Technischer Support
+81/389  28376: Kundenservice
+82/389  17695: Technischer Support
+83/389  27270: Technischer Support
+84/389  10192: Technischer Support
+85/389  26125: Vertriebsanfrage
+86/389  23143: Kundenservice
+87/389  15718: Technischer Support
+88/389  24647: Vertriebsanfrage
+89/389  24299: Vertriebsanfrage
+90/389  3160: Technischer Support
+91/389  25413: Kundenservice
+92/389  5421: Rechnung/Zahlung
+93/389  28558: Technischer Support
+94/389  7024: Technischer Support
+95/389  18311: Technischer Support
+96/389  25151: Technischer Support
+97/389  2610: Vertriebsanfrage
+98/389  19258: Kundenservice
+99/389  8436: Technischer Support
+100/389  16991: Kundenservice
+101/389  9954: Kundenservice
+102/389  7345: Vertriebsanfrage
+103/389  5764: Technischer Support
+104/389  18640: Rechnung/Zahlung
+105/389  8945: Vertriebsanfrage
+106/389  16891: Technischer Support
+107/389  27466: Technischer Support
+108/389  6065: Vertriebsanfrage
+109/389  2181: Technischer Support
+110/389  13642: Kundenservice
+111/389  26788: Kundenservice
+112/389  24327: Technischer Support
+113/389  19061: Vertriebsanfrage
+114/389  18488: Kundenservice
+115/389  2466: Technischer Support
+116/389  19426: Technischer Support
+117/389  27823: Vertriebsanfrage
+118/389  4749: Technischer Support
+119/389  28038: Technischer Support
+120/389  5882: Technischer Support
+121/389  17895: Technischer Support
+122/389  25571: Rechnung/Zahlung
+123/389  4550: Vertriebsanfrage
+124/389  24748: Vertriebsanfrage
+125/389  9160: Technischer Support
+126/389  28375: Technischer Support
+127/389  12962: Technischer Support
+128/389  6797: Technischer Support
+129/389  586: Technischer Support
+130/389  8145: Technischer Support
+131/389  19245: Technischer Support
+132/389  9616: Technischer Support
+133/389  13431: Technischer Support
+134/389  4058: Technischer Support
+135/389  10270: Vertriebsanfrage
+136/389  9743: Vertriebsanfrage
+137/389  26497: Technischer Support
+138/389  18217: Rechnung/Zahlung
+139/389  4207: Vertriebsanfrage
+140/389  13397: Technischer Support
+141/389  21403: Technischer Support
+142/389  22373: Technischer Support
+143/389  12823: Technischer Support
+144/389  20582: Technischer Support
+145/389  14099: Kundenservice
+146/389  22539: Technischer Support
+147/389  20262: Vertriebsanfrage
+148/389  22644: Technischer Support
+149/389  13597: Technischer Support
+150/389  8248: Kundenservice
+151/389  13827: Technischer Support
+152/389  12256: Technischer Support
+153/389  7354: Technischer Support
+154/389  2899: Vertriebsanfrage
+155/389  19593: Technischer Support
+156/389  5939: Technischer Support
+157/389  21799: Technischer Support
+158/389  27870: Vertriebsanfrage
+159/389  13316: Technischer Support
+160/389  25313: Technischer Support
+161/389  5304: Technischer Support
+162/389  27117: Vertriebsanfrage
+163/389  3482: Rechnung/Zahlung
+164/389  9519: Technischer Support
+165/389  3879: Vertriebsanfrage
+166/389  1128: Technischer Support
+167/389  17586: Technischer Support
+168/389  9686: Vertriebsanfrage
+169/389  19974: Rechnung/Zahlung
+170/389  1541: Technischer Support
+171/389  28312: Technischer Support
+172/389  20726: Technischer Support
+173/389  14919: Vertriebsanfrage
+174/389  21116: Technischer Support
+175/389  26134: Technischer Support
+176/389  7553: Technischer Support
+177/389  17766: Rechnung/Zahlung
+178/389  24700: Kundenservice
+179/389  24143: Kundenservice
+180/389  3846: Technischer Support
+181/389  8516: Technischer Support
+182/389  20233: Vertriebsanfrage
+183/389  18029: Vertriebsanfrage
+184/389  3339: Vertriebsanfrage
+185/389  6531: Vertriebsanfrage
+186/389  7164: Technischer Support
+187/389  6161: Technischer Support
+188/389  13684: Vertriebsanfrage
+189/389  4829: Technischer Support
+190/389  17654: Technischer Support
+191/389  14206: Technischer Support
+192/389  8709: Technischer Support
+193/389  13403: Technischer Support
+194/389  15340: Technischer Support
+195/389  18934: Technischer Support
+196/389  19613: Technischer Support
+197/389  8979: Vertriebsanfrage
+198/389  9244: Vertriebsanfrage
+199/389  7559: Kundenservice
+200/389  15236: Vertriebsanfrage
+201/389  15179: Technischer Support
+202/389  1300: Technischer Support
+203/389  22839: Technischer Support
+204/389  23548: Technischer Support
+205/389  9286: Vertriebsanfrage
+206/389  17495: Rechnung/Zahlung
+207/389  22267: Technischer Support
+208/389  21979: Vertriebsanfrage
+209/389  6407: Vertriebsanfrage
+210/389  23700: Technischer Support
+211/389  242: Technischer Support
+212/389  27738: Vertriebsanfrage
+213/389  15297: Rechnung/Zahlung
+214/389  9855: Technischer Support
+215/389  25297: Kundenservice
+216/389  1319: Technischer Support
+217/389  11537: Technischer Support
+218/389  26805: Technischer Support
+219/389  25492: Technischer Support
+220/389  26424: Technischer Support
+221/389  25567: Technischer Support
+222/389  23034: Technischer Support
+223/389  27687: Technischer Support
+224/389  19618: Kundenservice
+225/389  13103: Vertriebsanfrage
+226/389  14602: Kundenservice
+227/389  4461: Kundenservice
+228/389  23167: Vertriebsanfrage
+229/389  7982: Vertriebsanfrage
+230/389  26587: Technischer Support
+231/389  24252: Vertriebsanfrage
+232/389  26361: Vertriebsanfrage
+233/389  25667: Vertriebsanfrage
+234/389  15135: Technischer Support
+235/389  2025: Technischer Support
+236/389  26384: Kundenservice
+237/389  5065: Technischer Support
+238/389  27336: Technischer Support
+239/389  25395: Kundenservice
+240/389  8213: Technischer Support
+241/389  16260: Technischer Support
+242/389  22408: Technischer Support
+243/389  15936: Vertriebsanfrage
+244/389  25854: Technischer Support
+245/389  21928: Vertriebsanfrage
+246/389  7165: Vertriebsanfrage
+247/389  14839: Technischer Support
+248/389  26015: Vertriebsanfrage
+249/389  28222: Technischer Support
+250/389  21835: Technischer Support
+251/389  26796: Kundenservice
+252/389  3243: Technischer Support
+253/389  25803: Vertriebsanfrage
+254/389  22152: Kundenservice
+255/389  24478: Rechnung/Zahlung
+256/389  5635: Kundenservice
+257/389  2011: Vertriebsanfrage
+258/389  24241: Technischer Support
+259/389  18100: Technischer Support
+260/389  8215: Technischer Support
+261/389  12123: Vertriebsanfrage
+262/389  4220: Kundenservice
+263/389  11591: Vertriebsanfrage
+264/389  4319: Vertriebsanfrage
+265/389  5999: Technischer Support
+266/389  24197: Kundenservice
+267/389  9016: Technischer Support
+268/389  20197: Technischer Support
+269/389  10822: Technischer Support
+270/389  9650: Kundenservice
+271/389  644: Technischer Support
+272/389  28261: Technischer Support
+273/389  17372: Vertriebsanfrage
+274/389  2546: Rechnung/Zahlung
+275/389  7591: Kundenservice
+276/389  5617: Kundenservice
+277/389  8441: Technischer Support
+278/389  6305: Kundenservice
+279/389  13610: Technischer Support
+280/389  28452: Rechnung/Zahlung
+281/389  6665: Vertriebsanfrage
+282/389  8054: Technischer Support
+283/389  11442: Kundenservice
+284/389  3660: Technischer Support
+285/389  23843: Technischer Support
+286/389  22319: Vertriebsanfrage
+287/389  14048: Kundenservice
+288/389  8252: Technischer Support
+289/389  11723: Vertriebsanfrage
+290/389  24465: Rechnung/Zahlung
+291/389  5664: Technischer Support
+292/389  24508: Rechnung/Zahlung
+293/389  17556: Vertriebsanfrage
+294/389  45: Vertriebsanfrage
+295/389  2289: Technischer Support
+296/389  23260: Technischer Support
+297/389  18088: Rechnung/Zahlung
+298/389  27783: Vertriebsanfrage
+299/389  23484: Vertriebsanfrage
+300/389  8647: Vertriebsanfrage
+301/389  25575: Technischer Support
+302/389  28149: Technischer Support
+303/389  13681: Technischer Support
+304/389  3024: Technischer Support
+305/389  6019: Technischer Support
+306/389  26206: Technischer Support
+307/389  15147: Technischer Support
+308/389  20727: Rechnung/Zahlung
+309/389  24434: Kundenservice
+310/389  10782: Technischer Support
+311/389  4361: Kundenservice
+312/389  25383: Vertriebsanfrage
+313/389  13488: Rechnung/Zahlung
+314/389  22399: Technischer Support
+315/389  22554: Technischer Support
+316/389  21957: Vertriebsanfrage
+317/389  9676: Kundenservice
+318/389  26492: Vertriebsanfrage
+319/389  18143: Vertriebsanfrage
+320/389  19973: Vertriebsanfrage
+321/389  11324: Technischer Support
+322/389  7374: Technischer Support
+323/389  26476: Vertriebsanfrage
+324/389  28297: Technischer Support
+325/389  27626: Technischer Support
+326/389  10744: Technischer Support
+327/389  11419: Technischer Support
+328/389  17190: Technischer Support
+329/389  19257: Vertriebsanfrage
+330/389  6568: Technischer Support
+331/389  27729: Technischer Support
+332/389  26313: Technischer Support
+333/389  24349: Technischer Support
+334/389  27132: Technischer Support
+335/389  26285: Kundenservice
+336/389  16429: Technischer Support
+337/389  4638: Technischer Support
+338/389  9343: Technischer Support
+339/389  9063: Technischer Support
+340/389  8293: Kundenservice
+341/389  10391: Technischer Support
+342/389  11565: Technischer Support
+343/389  26705: Kundenservice
+344/389  5143: Technischer Support
+345/389  22582: Kundenservice
+346/389  13041: Kundenservice
+347/389  7698: Kundenservice
+348/389  16703: Rechnung/Zahlung
+349/389  25721: Technischer Support
+350/389  16647: Technischer Support
+351/389  24168: Rechnung/Zahlung
+352/389  22903: Technischer Support
+353/389  4386: Technischer Support
+354/389  3185: Technischer Support
+355/389  493: Vertriebsanfrage
+356/389  4904: Kundenservice
+357/389  26189: Technischer Support
+358/389  5744: Technischer Support
+359/389  6625: Vertriebsanfrage
+360/389  22043: Vertriebsanfrage
+361/389  7177: Vertriebsanfrage
+362/389  8741: Kundenservice
+363/389  20564: Technischer Support
+364/389  944: Technischer Support
+365/389  1060: Technischer Support
+366/389  14413: Vertriebsanfrage
+367/389  23054: Vertriebsanfrage
+368/389  7078: Vertriebsanfrage
+369/389  13176: Kundenservice
+370/389  11323: Technischer Support
+371/389  24430: Technischer Support
+372/389  22430: Kundenservice
+373/389  28432: Technischer Support
+374/389  21438: Kundenservice
+375/389  21363: Rechnung/Zahlung
+376/389  27110: Technischer Support
+377/389  25067: Technischer Support
+378/389  4795: Rechnung/Zahlung
+379/389  27657: Kundenservice
+380/389  27406: Technischer Support
+381/389  8571: Technischer Support
+382/389  17453: Technischer Support
+383/389  20174: Technischer Support
+384/389  16726: Vertriebsanfrage
+385/389  1054: Vertriebsanfrage
+386/389  18481: Vertriebsanfrage
+387/389  25167: Kundenservice
+388/389  6989: Kundenservice
+389/389  14399: Kundenservice
+
+===== Few-Shot, 300 Testtickets (gemessen am Label des Datensatzes) =====
+Modell: gpt-6-luna
+Accuracy: 0.373
+Ungültige Antworten: 0 von 300
+                      precision    recall  f1-score   support
+
+    Rechnung/Zahlung      1.000     0.400     0.571        60
+Reklamation/Rückgabe      0.000     0.000     0.000        60
+    Vertriebsanfrage      0.366     0.433     0.397        60
+       Kundenservice      0.282     0.183     0.222        60
+ Technischer Support      0.307     0.850     0.451        60
+
+            accuracy                          0.373       300
+           macro avg      0.391     0.373     0.328       300
+        weighted avg      0.391     0.373     0.328       300
+
+Tokens gesamt: 234927 Input, 4690 Output
+Ø Antwortzeit: 0.85 s pro E-Mail
+
+Vergleich (300 Testtickets)   Accuracy  Makro-F1  Ø Input-Tok.  US-$/1.000  Ø Sek.
+Zero-Shot                        34.3%     0.296           176       0.025    1.12
+Few-Shot                         37.3%     0.328           783       0.086    0.85
+
+Konfusionsmatrix Few-Shot (Zeilen = Label, Spalten = Vorhersage)
+    RZ  RR  VA  KS  TS
+RZ  24   0  12   6  18
+RR   0   0  11   9  40
+VA   0   0  26   9  25
+KS   0   0  17  11  32
+TS   0   0   5   4  51
+
+===== Genauigkeit auf den 100 geprüften Tickets =====
+Verfahren     gegen Label  gegen Manuell
+Zero-Shot           23.0%          66.0%
+Few-Shot            25.0%          77.0%
+Ungültige Few-Shot-Antworten: 0 von 100
+
+Tickets mit falschem Label (67): folgt die Vorhersage dem Label oder dem Inhalt?
+Zero-Shot    wie Label:   1   wie Inhalt:  44   weder noch:  22
+Few-Shot     wie Label:   1   wie Inhalt:  53   weder noch:  13
+Tickets mit korrektem Label (33):
+Zero-Shot    richtig:  22 von 33
+Few-Shot     richtig:  24 von 33
+
+Konfusionsmatrix Few-Shot gegen die manuelle Kategorie (Zeilen = Manuell, Spalten = Vorhersage)
+    RZ  RR  VA  KS  TS
+RZ   6   0   0   0   1
+RR   0   0   0   0   0
+VA   0   0  11   1   0
+KS   0   0   6  21  13
+TS   0   0   1   1  39
+
+Process finished with exit code 0
